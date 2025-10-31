@@ -1,0 +1,26 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Compiled files
+target/
+*.class
+
+# Logs
+*.log
+
+# Local configuration
+src/main/resources/application-local.properties
+
+# Test files
+src/test/
+
+# Maven wrapper files that will be copied explicitly
+.mvn/wrapper/maven-wrapper.jar
