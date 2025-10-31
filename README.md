@@ -15,7 +15,7 @@ Note: If you have `jq` installed, JSON responses will be automatically formatted
 1. Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/khadkapratikchha-bit/user-management-service.git
 cd user-management-service
 ```
 
